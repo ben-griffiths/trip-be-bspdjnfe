@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:24:01.390657Z",
+ "updated": "2026-12-09T13:12:45.160904Z",
  "lists": {
   "Brussels": [
    {
@@ -16,9 +16,6 @@
       "Ice cream shop"
      ],
      "website": "https://www.domenicafood.com/",
-     "rating": 4.7,
-     "reviews": 130,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -64,7 +61,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/8571324740010029913.jpg",
      "kind": "photo",
@@ -83,9 +80,6 @@
       "Restaurant"
      ],
      "website": "https://www.ralphbrussels.com/",
-     "rating": 4.6,
-     "reviews": 157,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -125,7 +119,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/1109108161551380672.jpg",
      "kind": "photo",
@@ -149,9 +143,6 @@
       "Restaurant"
      ],
      "website": "https://ramboburger.com/",
-     "rating": 4.5,
-     "reviews": 2007,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -197,7 +188,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/15107224357943264223.jpg",
      "kind": "photo",
@@ -216,12 +207,9 @@
       "Hotel"
      ],
      "website": "https://www.nh-hotels.com/en/hotel/nh-brussels-carrefour-de-l-europe?utm_campaign=local-gmb&utm_medium=organic_search&utm_source=google_gmb",
-     "rating": 4.1,
-     "reviews": 1192,
-     "price": null,
      "hours": {}
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/158536316655591195.jpg",
      "kind": "photo",
@@ -276,7 +264,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/11302687989790057270.jpg",
      "kind": "photo",
@@ -295,9 +283,6 @@
       "Belgian restaurant"
      ],
      "website": "http://rdvda.be/",
-     "rating": 4.6,
-     "reviews": 2028,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -338,7 +323,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/6111646406630472782.jpg",
      "kind": "photo",
@@ -357,9 +342,6 @@
       "Belgian restaurant"
      ],
      "website": "https://www.90folies.com/boemvol",
-     "rating": 4.6,
-     "reviews": 2667,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -405,7 +387,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/6216445408517881932.jpg",
      "kind": "photo",
@@ -425,9 +407,6 @@
       "Japanese restaurant"
      ],
      "website": "https://www.instagram.com/mendo.ixelles/",
-     "rating": 4.8,
-     "reviews": 788,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -472,7 +451,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/614099865317596125.jpg",
      "kind": "photo",
@@ -491,9 +470,6 @@
       "Ramen restaurant"
      ],
      "website": "https://iekeikokuramen.com/",
-     "rating": 4.8,
-     "reviews": 1082,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -540,7 +516,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/4222528654632780658.jpg",
      "kind": "photo",
@@ -561,9 +537,6 @@
       "Restaurant"
      ],
      "website": "https://www.bigmammagroup.com/italian-restaurants/barracuda?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
-     "rating": 4.7,
-     "reviews": 11041,
-     "price": null,
      "hours": {
       "2026-12-09": [],
       "2026-12-10": [
@@ -616,7 +589,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/7795377989493462480.jpg",
      "kind": "photo",
@@ -636,9 +609,6 @@
       "Restaurant"
      ],
      "website": "http://oldboyrestaurant.be/",
-     "rating": 4.4,
-     "reviews": 1359,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -704,7 +674,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/9746207812909077969.jpg",
      "kind": "photo",
@@ -775,7 +745,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/3647443293097410601.jpg",
      "kind": "photo",
@@ -796,9 +766,6 @@
       "Tea room"
      ],
      "website": "https://www.tartelette.be/",
-     "rating": 4.9,
-     "reviews": 396,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -834,7 +801,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/13467070660307744325.jpg",
      "kind": "photo",
@@ -892,7 +859,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/12814528802184532586.jpg",
      "kind": "photo",
@@ -914,9 +881,6 @@
       "Takeaway"
      ],
      "website": "https://mylightspeed.app/QVYQYJWQ/C-ordering/menu",
-     "rating": 4.8,
-     "reviews": 217,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -957,7 +921,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/7126706423654883474.jpg",
      "kind": "photo",
@@ -978,9 +942,6 @@
       "Japanese restaurant"
      ],
      "website": "https://www.zuruzuru-ramen.be/",
-     "rating": 4.6,
-     "reviews": 1057,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1036,7 +997,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/3244214069350929798.jpg",
      "kind": "photo",
@@ -1055,9 +1016,6 @@
       "Restaurant"
      ],
      "website": "http://www.snackbarmartino.be/",
-     "rating": 4.5,
-     "reviews": 320,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1093,7 +1051,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/1706593725860988771.jpg",
      "kind": "photo",
@@ -1112,9 +1070,6 @@
       "Belgian restaurant"
      ],
      "website": "http://www.meme-gusta.be/",
-     "rating": 4.5,
-     "reviews": 2375,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1171,7 +1126,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/17083962374535094909.jpg",
      "kind": "photo",
@@ -1246,7 +1201,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/7322726804122268154.jpg",
      "kind": "photo",
@@ -1265,9 +1220,6 @@
       "Fondue restaurant"
      ],
      "website": "http://www.lepetitpatron.be/",
-     "rating": 4.5,
-     "reviews": 269,
-     "price": null,
      "hours": {
       "2026-12-09": [],
       "2026-12-10": [
@@ -1316,7 +1268,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/761386293703903304.jpg",
      "kind": "photo",
@@ -1341,7 +1293,7 @@
      "price": null,
      "hours": {}
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/12780045466001773025.jpg",
      "kind": "photo",
@@ -1362,9 +1314,6 @@
       "Fast food restaurant"
      ],
      "website": "http://www.chezalbert.be/",
-     "rating": 4.6,
-     "reviews": 3909,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1410,7 +1359,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/2638871526101653409.jpg",
      "kind": "photo",
@@ -1431,9 +1380,6 @@
       "Scenic point"
      ],
      "website": "https://www.visitbruges.be/en/rozenhoedkaai",
-     "rating": 4.8,
-     "reviews": 3297,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1479,7 +1425,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bruegge_View_from_Rozenhoedkaai.jpg/330px-Bruegge_View_from_Rozenhoedkaai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "kind": "photo",
@@ -1516,7 +1462,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/7293452383320493496.jpg",
      "kind": "photo",
@@ -1537,9 +1483,6 @@
       "Brasserie"
      ],
      "website": "http://www.lionbelgebrugge.be/",
-     "rating": 4.7,
-     "reviews": 742,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1586,7 +1529,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/15790159966955316380.jpg",
      "kind": "photo",
@@ -1606,9 +1549,6 @@
       "Small plates restaurant"
      ],
      "website": "http://www.onslowbrugge.be/",
-     "rating": 4.7,
-     "reviews": 448,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1661,7 +1601,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/12687416456309968077.jpg",
      "kind": "photo",
@@ -1682,9 +1622,6 @@
       "Tourist attraction"
      ],
      "website": "https://www.visitbruges.be/en/bonifaciusbrug-bonifaciusbridge",
-     "rating": 4.7,
-     "reviews": 4416,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1730,7 +1667,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/3416896348610423157.jpg",
      "kind": "photo",
@@ -1750,9 +1687,6 @@
       "Tourist attraction"
      ],
      "website": null,
-     "rating": 4.7,
-     "reviews": 18458,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1798,7 +1732,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/1031125286922357956.jpg",
      "kind": "photo",
@@ -1817,9 +1751,6 @@
       "French restaurant"
      ],
      "website": "https://www.theswanofbruges.be/en/",
-     "rating": 4.6,
-     "reviews": 42,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -1865,7 +1796,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/8947098123176107330.jpg",
      "kind": "photo",
@@ -1884,9 +1815,6 @@
       "Fine dining restaurant"
      ],
      "website": "http://www.assietteblanche.be/",
-     "rating": 4.7,
-     "reviews": 371,
-     "price": null,
      "hours": {
       "2026-12-09": [],
       "2026-12-10": [
@@ -1938,7 +1866,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/11592640612858337886.jpg",
      "kind": "photo",
@@ -1957,9 +1885,6 @@
       "Restaurant"
      ],
      "website": "https://www.vlaminck14.be/",
-     "rating": 4.5,
-     "reviews": 3197,
-     "price": null,
      "hours": {
       "2026-12-09": [],
       "2026-12-10": [
@@ -2000,7 +1925,7 @@
       ]
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/4335574426258011764.jpg",
      "kind": "photo",
@@ -2019,9 +1944,6 @@
       "Breakfast restaurant"
      ],
      "website": "https://www.instagram.com/hidebrugge?igsh=MW84ZTBwNmJlbjZjaA%3D%3D&utm_source=qr",
-     "rating": 4.9,
-     "reviews": 2858,
-     "price": null,
      "hours": {
       "2026-12-09": [
        [
@@ -2057,7 +1979,7 @@
       "2026-12-15": []
      }
     },
-    "det_at": 1796779382.2870457,
+    "det_at": 1796821903.1610525,
     "img": {
      "src": "img/12061839995568839989.jpg",
      "kind": "photo",
