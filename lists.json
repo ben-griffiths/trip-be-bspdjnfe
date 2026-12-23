@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:52:18.406481Z",
+ "updated": "2026-12-23T14:38:31.413452Z",
  "lists": {
   "Brussels": [
    {
@@ -64,7 +64,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/8571324740010029913.jpg",
      "kind": "photo",
@@ -125,7 +125,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/1109108161551380672.jpg",
      "kind": "photo",
@@ -150,7 +150,7 @@
      ],
      "website": "https://ramboburger.com/",
      "rating": 4.5,
-     "reviews": 2026,
+     "reviews": 2027,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -192,7 +192,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/15107224357943264223.jpg",
      "kind": "photo",
@@ -216,7 +216,7 @@
      "price": null,
      "hours": {}
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/158536316655591195.jpg",
      "kind": "photo",
@@ -271,7 +271,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/11302687989790057270.jpg",
      "kind": "photo",
@@ -328,7 +328,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/6111646406630472782.jpg",
      "kind": "photo",
@@ -348,7 +348,7 @@
      ],
      "website": "https://www.90folies.com/boemvol",
      "rating": 4.6,
-     "reviews": 2750,
+     "reviews": 2755,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -395,7 +395,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/6216445408517881932.jpg",
      "kind": "photo",
@@ -448,7 +448,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/614099865317596125.jpg",
      "kind": "photo",
@@ -468,7 +468,7 @@
      ],
      "website": "https://iekeikokuramen.com/",
      "rating": 4.8,
-     "reviews": 1086,
+     "reviews": 1087,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -485,22 +485,9 @@
        [
         690,
         810
-       ],
-       [
-        1140,
-        1230
        ]
       ],
-      "2026-12-25": [
-       [
-        690,
-        810
-       ],
-       [
-        1140,
-        1230
-       ]
-      ],
+      "2026-12-25": [],
       "2026-12-26": [
        [
         690,
@@ -511,12 +498,17 @@
         1230
        ]
       ],
-      "2026-12-27": [],
+      "2026-12-27": [
+       [
+        720,
+        840
+       ]
+      ],
       "2026-12-28": [],
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/4222528654632780658.jpg",
      "kind": "photo",
@@ -538,7 +530,7 @@
      ],
      "website": "https://www.bigmammagroup.com/italian-restaurants/barracuda?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
      "rating": 4.7,
-     "reviews": 11145,
+     "reviews": 11146,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -597,7 +589,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/7795377989493462480.jpg",
      "kind": "photo",
@@ -618,7 +610,7 @@
      ],
      "website": "http://oldboyrestaurant.be/",
      "rating": 4.4,
-     "reviews": 1368,
+     "reviews": 1369,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -667,7 +659,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/9746207812909077969.jpg",
      "kind": "photo",
@@ -738,7 +730,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/3647443293097410601.jpg",
      "kind": "photo",
@@ -760,7 +752,7 @@
      ],
      "website": "https://www.tartelette.be/",
      "rating": 4.9,
-     "reviews": 401,
+     "reviews": 402,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -792,7 +784,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/13467070660307744325.jpg",
      "kind": "photo",
@@ -855,7 +847,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/12814528802184532586.jpg",
      "kind": "photo",
@@ -920,7 +912,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/7126706423654883474.jpg",
      "kind": "photo",
@@ -972,7 +964,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/3244214069350929798.jpg",
      "kind": "photo",
@@ -1029,7 +1021,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/1706593725860988771.jpg",
      "kind": "photo",
@@ -1049,7 +1041,7 @@
      ],
      "website": "http://www.meme-gusta.be/",
      "rating": 4.5,
-     "reviews": 2384,
+     "reviews": 2385,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -1080,7 +1072,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/17083962374535094909.jpg",
      "kind": "photo",
@@ -1155,7 +1147,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/7322726804122268154.jpg",
      "kind": "photo",
@@ -1225,7 +1217,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/761386293703903304.jpg",
      "kind": "photo",
@@ -1246,11 +1238,11 @@
      ],
      "website": null,
      "rating": 4.8,
-     "reviews": 1168,
+     "reviews": 1167,
      "price": null,
      "hours": {}
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/12780045466001773025.jpg",
      "kind": "photo",
@@ -1314,7 +1306,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/2638871526101653409.jpg",
      "kind": "photo",
@@ -1383,7 +1375,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bruegge_View_from_Rozenhoedkaai.jpg/330px-Bruegge_View_from_Rozenhoedkaai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "kind": "photo",
@@ -1420,7 +1412,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/7293452383320493496.jpg",
      "kind": "photo",
@@ -1442,7 +1434,7 @@
      ],
      "website": "http://www.lionbelgebrugge.be/",
      "rating": 4.7,
-     "reviews": 744,
+     "reviews": 745,
      "price": null,
      "hours": {
       "2026-12-23": [],
@@ -1490,7 +1482,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/15790159966955316380.jpg",
      "kind": "photo",
@@ -1565,7 +1557,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/12687416456309968077.jpg",
      "kind": "photo",
@@ -1634,7 +1626,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/3416896348610423157.jpg",
      "kind": "photo",
@@ -1655,7 +1647,7 @@
      ],
      "website": null,
      "rating": 4.7,
-     "reviews": 18640,
+     "reviews": 18641,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -1702,7 +1694,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/1031125286922357956.jpg",
      "kind": "photo",
@@ -1769,7 +1761,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/8947098123176107330.jpg",
      "kind": "photo",
@@ -1842,7 +1834,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/11592640612858337886.jpg",
      "kind": "photo",
@@ -1865,7 +1857,7 @@
      ],
      "website": "https://www.vlaminck14.be/",
      "rating": 4.5,
-     "reviews": 3180,
+     "reviews": 3179,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -1912,7 +1904,7 @@
       ]
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/4335574426258011764.jpg",
      "kind": "photo",
@@ -1932,7 +1924,7 @@
      ],
      "website": "https://www.instagram.com/hidebrugge?igsh=MW84ZTBwNmJlbjZjaA%3D%3D&utm_source=qr",
      "rating": 4.9,
-     "reviews": 2948,
+     "reviews": 2953,
      "price": null,
      "hours": {
       "2026-12-23": [
@@ -1969,7 +1961,7 @@
       "2026-12-29": []
      }
     },
-    "det_at": 1798008679.621963,
+    "det_at": 1798036649.7905521,
     "img": {
      "src": "img/12061839995568839989.jpg",
      "kind": "photo",
